@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<speak xmlns="http://www.w3.org/2001/10/synthesis"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       version="1.0">
+
+<!--
+<s xml:lang="en-UK">
+    I <prosody pitch="+20%">didn't</prosody> bring my <prosody pitch="+40%">red</prosody> <prosody pitch="-20%">hat</prosody>
+</s>
+-->
+
+<s xml:lang="en-UK">
+    yellow pears were lovely
+</s>
+
+<s xml:lang="en-UK">
+  some men shave in the morning
+</s>
+
+<s xml:lang="en-UK">
+    the big fish got away
+</s>
+
+<s xml:lang="en-UK">
+    she’s calling her daughter
+</s>
+
+<s xml:lang="en-UK">
+  they knocked on the window
+</s>
+
+<s xml:lang="en-UK">
+  they walked across the grass
+</s>
+
+<s xml:lang="en-UK">
+  he dropped his money
+</s>
+
+<s xml:lang="en-UK">
+  the dogs go for a walk
+</s>
+
+<s xml:lang="en-UK">
+  they waited for one hour while the train stopped at the station
+</s>
+
+<s xml:lang="en-UK">
+  the fire is very hot but the room’s getting cold
+</s>
+
+<s xml:lang="en-UK">
+  the lady washed the shirt since the washing machine broke
+</s>
+
+<s xml:lang="en-UK">
+  the old man worries that a tree fell on the house
+</s>
+
+<s xml:lang="en-UK">
+  the football game’s over and people are going home
+</s>
+
+<s xml:lang="en-UK">
+  the two farmers are talking as they sit on a wooden bench
+</s>
+
+<s xml:lang="en-UK">
+  the daughter laid the table and the children are all eating
+</s>
+
+<s xml:lang="en-UK">
+  while the truck climbs the hill, the driver waits by the corner
+</s>
+
+</speak>

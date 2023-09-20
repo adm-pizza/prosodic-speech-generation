@@ -1,0 +1,72 @@
+#!/usr/bin/python3
+
+import html, sys
+
+from google.cloud import texttospeech
+
+def synthesize_ssml(ssml, outfile, gender="male"):
+    """Synthesizes speech from the input string of ssml.
+
+    Note: ssml must be well-formed according to:
+        https://www.w3.org/TR/speech-synthesis/
+
+    Example: <speak>Hello there.</speak>
+    """
+
+    client = texttospeech.TextToSpeechClient()
+
+    input_text = texttospeech.SynthesisInput(ssml=ssml)
+
+
+
+    # Note: the voice can also be specified by name.
+    # Names of voices can be retrieved with client.list_voices().
+    voice = texttospeech.VoiceSelectionParams(
+        language_code="en-US",
+        #name="en-US-Standard-C",
+        ssml_gender=texttospeech.SsmlVoiceGender.MALE,
+    )
+
+    audio_config = texttospeech.AudioConfig(
+        audio_encoding=texttospeech.AudioEncoding.MP3
+    )
+
+    response = client.synthesize_speech(
+        input=input_text, voice=voice, audio_config=audio_config
+    )
+
+    # Writes the synthetic audio to the output file.
+    with open(outfile, "wb") as out:
+        out.write(response.audio_content)
+        print("Audio content written to file " + outfile)
+
+
+def quit_cause_incorrect_input():
+    print(sys.argv)
+    print("Usage: google-tts.py [gender] sample.ssml")
+    print("[gender]:    'male' (default) or 'female'")
+    print("Output format: sample.mp3")
+    sys.exit()
+
+
+gender = "male" #texttospeech.SsmlVoiceGender.MALE
+if len(sys.argv) != 2 and len(sys.argv) !=3:
+    quit_cause_incorrect_input()
+elif len(sys.argv)==3:
+    gender = sys.argv[2]
+
+
+
+ssmlfile = sys.argv[1]
+ssml = ""
+
+outfile = str.split(ssmlfile, '.')[0]+'.mp3'
+
+print("opening "+ssmlfile)
+print("writing to "+outfile)
+
+
+with open(ssmlfile, 'r') as f:
+    ssml = f.read()
+
+synthesize_ssml(ssml, outfile, gender)

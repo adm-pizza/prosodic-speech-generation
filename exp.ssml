@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<speak xmlns="http://www.w3.org/2001/10/synthesis"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       version="1.0">
+
+<s xml:lang="en-UK">
+    yellow <prosody pitch="-2st">pears</prosody> were <prosody pitch="+2st">lovely</prosody>.
+</s>
+
+</speak>

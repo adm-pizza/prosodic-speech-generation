@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<speak xmlns="http://www.w3.org/2001/10/synthesis"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       version="1.0">
+
+  <s xml:lang="en-UK">
+    they waited for <prosody pitch="+10%">one</prosody> <prosody rate="slow" pitch="+30%">hour</prosody><break time="0.1s"/> <prosody pitch="+10%">while the</prosody> train <prosody pitch="+30%">stopped at the</prosody> station.
+  </s>
+
+</speak>
